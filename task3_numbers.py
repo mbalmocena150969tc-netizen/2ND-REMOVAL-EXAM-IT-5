@@ -36,3 +36,7 @@ minutes = int(input())
 payment = float(input())
 
 # TODO - Write your code below.
+
+rate_rate = "rate_text"
+rate_minutes = "minutes"
+rate_payment = "payment"
