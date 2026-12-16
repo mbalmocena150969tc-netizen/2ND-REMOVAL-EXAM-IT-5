@@ -47,3 +47,34 @@ permit = input()
 payment = float(input())
 
 # TODO - Write your code below.
+
+clean_first = "first_name"
+clean_last = "last_name"
+clean_plate = "plate"
+clean_rate = "rate_text"
+clean_minutes = "minutes"
+clean_permit = "permit"
+clean_payment = "payment"
+
+initial = f"first_name [0]" "first_name [0]"
+convert = f"initial 3" "initial [3]"
+
+rate = {f"rate_rate % 2"} & {f"rare_minutes % 2"} &{f"rate_payment % 2"}
+
+if customer >= 20:
+    print("student")
+elif customer in 40:
+    print("faculty") or ("staff")
+    print("Payment OK")
+else: 
+    print("Insufficient payment.")
+
+print("Driver: ")
+print("Plate: ")
+print("Location: ")
+print("Ticket: ")
+print("Duration: ")
+print("Hours billed: ")
+print("Parking fee: ")
+print("Paid: ")
+print("Change: ")
