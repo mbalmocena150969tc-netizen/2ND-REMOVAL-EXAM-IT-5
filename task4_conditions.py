@@ -35,3 +35,19 @@ parking_fee = float(input())
 payment = float(input())
 
 # TODO - Write your code below.
+
+
+add_permit = "permit"
+add_parking = "parking_fee"
+add_payment = "payment"
+
+if customer >= 20:
+    print("student")
+elif customer in 40:
+    print("faculty") or ("staff")
+    print("Payment OK")
+else: 
+    print("Insufficient payment.")
+
+print("Discount: ")
+print("Amount due: ")
