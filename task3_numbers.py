@@ -40,3 +40,10 @@ payment = float(input())
 rate_rate = "rate_text"
 rate_minutes = "minutes"
 rate_payment = "payment"
+
+rate = {f"rate_rate % 2"} & {f"rare_minutes % 2"} &{f"rate_payment % 2"}
+print("Duration: ")
+print("Hours billed: ")
+print("Parking fee: ")
+print("Paid: ")
+print("Change: ")
