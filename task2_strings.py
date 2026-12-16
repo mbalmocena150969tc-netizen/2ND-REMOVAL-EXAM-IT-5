@@ -34,3 +34,17 @@ area = input()
 slot = input()
 
 # TODO - Write your code below.
+
+clean_first = "first_name"
+clean_last = "last_name"
+clean_plate = "plate"
+clean_area = "area"
+clean_slot = "slot"
+
+initial = f"first_name [0]" "first_name [0]"
+convert = f"initial 3" "initial [3]"
+
+print("Driver: ")
+print("Plate: ")
+print("Location: ")
+print("Ticket: ")
